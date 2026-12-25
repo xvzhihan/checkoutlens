@@ -125,6 +125,7 @@ Filesystem matching is approximate. Case-sensitive volumes, Unicode versions and
 
 ```sh
 node --test
+npm run verify:package
 npm run check
 ```
 

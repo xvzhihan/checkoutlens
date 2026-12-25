@@ -14,10 +14,13 @@ Use Git and Node.js 20 or newer. There are no runtime or development packages to
 node --test
 node --test test/analyze.test.js
 npm run demo
+npm run verify:package
 npm run check
 ```
 
 The last command inspects the staged index, including unchanged names. Run it after staging changes. The integration tests write temporary repositories and clean them up. Use `git mktree -z` or a string fixture when a name cannot be created on Windows or macOS.
+
+Before a release, `npm run verify:package` packs the project, installs it offline in a fresh directory, imports the public library and renders an HTML report using the installed CLI. CI runs this check on Ubuntu, Windows and macOS 26 Intel with Node.js 20 and 24.
 
 ## Where changes belong
 

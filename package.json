@@ -26,6 +26,7 @@
   "keywords": ["git", "checkout", "case-sensitivity", "portability", "unicode", "windows", "macos", "cli"],
   "scripts": {
     "test": "node --test",
+    "verify:package": "node scripts/verify-package.js",
     "demo": "node bin/checkoutlens.js --demo --fail-on never",
     "check": "node bin/checkoutlens.js --staged --fail-on warning"
   }

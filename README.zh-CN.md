@@ -18,6 +18,8 @@ node bin/checkoutlens.js --demo --lang zh --fail-on never
 
 示例包含 17 条路径，会报告 3 个新增错误、1 个新增警告，排除 1 个原有问题。它不会在硬盘上创建这些冲突文件。
 
+也可以[复现 Linux 内核快照中的 13 组冲突](docs/field-checks.md#reproduce-the-linux-case)。例子只读取 98,370 条 Git 路径，无需把内核源码检出到本地。
+
 ### 检查自己的仓库
 
 将下面的路径替换成你本机的 Git 仓库路径。默认读取最新提交。

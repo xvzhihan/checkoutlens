@@ -1,7 +1,7 @@
 # CheckoutLens
 
 [![CI](https://github.com/xvzhihan/checkoutlens/actions/workflows/ci.yml/badge.svg)](https://github.com/xvzhihan/checkoutlens/actions/workflows/ci.yml)
-[中文说明](README.zh-CN.md) · [Rules and limitations](docs/rules.md) · [Contributing](CONTRIBUTING.md)
+[中文说明](README.zh-CN.md) · [Rules and limitations](docs/rules.md) · [Real Git trees](docs/field-checks.md) · [Contributing](CONTRIBUTING.md)
 
 Catch Windows and macOS checkout conflicts before merging a pull request.
 
@@ -29,6 +29,8 @@ ERROR  case-collision  [Windows, macOS]
   src/icon.tsx
   These paths conflict after ignoring case. Rename one or more entries so each is distinct.
 ```
+
+For a real example, [reproduce the 13 case conflicts in a Linux kernel snapshot](docs/field-checks.md#reproduce-the-linux-case) without checking out any of its 98,370 paths.
 
 For a standalone, searchable report, run the command below and open the file locally.
 

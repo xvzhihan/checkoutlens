@@ -22,7 +22,7 @@
       "default": "./src/index.js"
     }
   },
-  "files": ["bin", "src", "README.zh-CN.md", "docs/rules.md", "CONTRIBUTING.md"],
+  "files": ["bin", "src", "README.zh-CN.md", "docs", "CONTRIBUTING.md"],
   "keywords": ["git", "checkout", "case-sensitivity", "portability", "unicode", "windows", "macos", "cli"],
   "scripts": {
     "test": "node --test",

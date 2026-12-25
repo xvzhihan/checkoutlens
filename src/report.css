@@ -1,0 +1,81 @@
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  margin: 0;
+  color: #162c29;
+  background: #f6f8f7;
+  font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+}
+.wrap { width: min(1056px, 91%); margin: auto; }
+header { border-bottom: 1px solid #dce4df; background: #fff; }
+header .wrap, .toolbar, .brand, .meta, #filters { display: flex; align-items: center; gap: 10px; }
+header .wrap, .toolbar { justify-content: space-between; }
+header .wrap { height: 70px; }
+.brand { font-size: 21px; font-weight: 700; letter-spacing: -.7px; }
+.tag { color: #075c4c; background: #e4f4ee; padding: 4px 12px; font-size: 13px; border-radius: 15px; }
+h1, h2, h3, ul, p, dd { margin: 0; }
+h1 { font-size: clamp(27px, 4vw, 38px); padding-top: 36px; letter-spacing: -.8px; }
+h2 { font-size: 19px; }
+h3 { font-size: 16px; margin-top: 6px; }
+.meta { flex-wrap: wrap; gap: 6px 16px; margin: 6px 0 24px; font-size: 14px; min-width: 0; }
+.meta, dt, footer, .kind code { color: #526861; }
+.meta span { max-width: 100%; overflow-wrap: anywhere; }
+.meta span + span { border-left: 1px solid #cfd9d5; padding-left: 16px; }
+code, ul { font: 14px/1.55 "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+dl, .list { background: #fff; border-radius: 14px; border: 1px solid #dce4df; }
+dl { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; padding: 24px 0; margin: 0; }
+dl div { padding: 0 26px; }
+dl div + div { border-left: 1px solid #e1e8e4; }
+dt { font-size: 14px; }
+dd { font-size: 32px; line-height: 1.2; font-weight: 600; margin-top: 4px; font-variant-numeric: tabular-nums; }
+dl div:nth-child(2) dd { color: #b43421; }
+dl div:nth-child(3) dd { color: #945410; }
+.toolbar { flex-wrap: wrap; margin: 36px 0 14px; }
+#total { margin-left: 3px; font: 500 15px/1.2 system-ui; color: #526861; }
+select, input { font: inherit; font-size: 14px; padding: 8px 10px; height: 38px; color: inherit; background: white; border: 1px solid #cbd7d2; border-radius: 8px; }
+input { min-width: 0; width: 220px; }
+:focus-visible { outline: 2px solid #077767; outline-offset: 2px; }
+article { display: grid; grid-template-columns: 205px 1fr auto; gap: 18px; padding: 22px 26px; break-inside: avoid; }
+article + article { border-top: 1px solid #e1e8e4; }
+.kind code { font-size: 12px; }
+.badge, .platform span { display: inline-block; padding: 2px 8px; font-size: 12px; font-weight: 600; border-radius: 5px; }
+.badge { background: #ffede9; color: #a52d1f; }
+[data-level="warning"] .badge { background: #fff3d8; color: #87500b; }
+.why, .kind { min-width: 0; overflow-wrap: anywhere; }
+ul { padding: 0; list-style: none; }
+li { white-space: pre-wrap; font-weight: 600; }
+li + li { margin-top: 4px; }
+li small { font-size: 13px; font-weight: 400; margin-left: 14px; color: #546862; }
+p { color: #465e56; font-size: 14px; margin-top: 7px; }
+.platform { display: flex; align-items: start; gap: 6px; }
+.platform span { background: #f1f4f3; color: #435950; }
+#empty { text-align: center; padding: 48px 16px; color: #41625b; }
+footer { font-size: 13px; padding: 22px 0 44px; }
+@media (max-width: 860px) {
+  article { grid-template-columns: 1fr auto; gap: 12px; }
+  .why { grid-column: 1/-1; grid-row: 2; }
+  dl div { padding: 0 14px; }
+  .kind h3 { display: inline; margin-left: 6px; }
+  .kind code { display: block; margin-top: 4px; }
+}
+@media (max-width: 640px) {
+  header .wrap { height: 58px; }
+  h1 { padding-top: 22px; }
+  .meta { margin-bottom: 16px; }
+  dl { grid-auto-flow: row; grid-template-columns: 1fr 1fr; row-gap: 16px; padding: 16px 0; }
+  dl div:nth-child(odd) { border-left: 0; }
+  dd { font-size: 26px; }
+  .toolbar { margin-top: 24px; }
+  #filters { width: 100%; flex-wrap: wrap; gap: 8px; }
+  #filters > * { flex: 1; min-width: 0; }
+  #filters input { flex-basis: 100%; }
+  article { padding: 16px; grid-template-columns: minmax(0, 1fr); }
+  .why { grid-row: 3; }
+  .platform { grid-row: 2; }
+  li small { display: block; margin-left: 0; }
+}
+@media print {
+  body { background: white; }
+  #filters { display: none; }
+  .wrap { width: 100%; }
+}

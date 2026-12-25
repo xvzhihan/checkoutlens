@@ -1,0 +1,32 @@
+{
+  "name": "checkoutlens",
+  "version": "0.1.0",
+  "description": "Find Windows and macOS checkout conflicts in a Git tree or index before merging.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xvzhihan/checkoutlens.git"
+  },
+  "homepage": "https://github.com/xvzhihan/checkoutlens#readme",
+  "bugs": "https://github.com/xvzhihan/checkoutlens/issues",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "checkoutlens": "bin/checkoutlens.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "files": ["bin", "src", "README.zh-CN.md", "docs/rules.md", "CONTRIBUTING.md"],
+  "keywords": ["git", "checkout", "case-sensitivity", "portability", "unicode", "windows", "macos", "cli"],
+  "scripts": {
+    "test": "node --test",
+    "demo": "node bin/checkoutlens.js --demo --fail-on never",
+    "check": "node bin/checkoutlens.js --staged --fail-on warning"
+  }
+}

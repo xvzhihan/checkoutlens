@@ -1,0 +1,26 @@
+name: Checkout mismatch
+description: Report a conflict CheckoutLens missed or an unexpected finding.
+title: "[Mismatch] "
+body:
+  - type: textarea
+    id: paths
+    attributes:
+      label: Minimal set of paths
+      description: Replace private names. Preserve case, spaces and Unicode escapes that affect the result.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Command, expected and actual behavior
+      description: Include the JSON rule ID and whether you used a baseline.
+    validations:
+      required: true
+  - type: textarea
+    id: host
+    attributes:
+      label: Environment
+      description: OS, volume case sensitivity if known, Git version, Node version, CheckoutLens version.
+    validations:
+      required: true

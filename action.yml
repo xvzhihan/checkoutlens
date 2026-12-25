@@ -1,0 +1,36 @@
+name: CheckoutLens
+description: 'Flag Git paths that collide or fail to check out on Windows and macOS.'
+branding:
+  icon: search
+  color: green
+inputs:
+  ref:
+    description: 'Local commit, tag or tree to inspect'
+    default: 'HEAD'
+  base:
+    description: 'Optional local baseline revision to exclude existing findings'
+    default: ''
+  platform:
+    description: 'all, windows, or macos'
+    default: 'all'
+  max-path:
+    description: 'Relative Windows path budget in UTF-16 units. Zero disables this warning.'
+    default: '0'
+  fail-on:
+    description: 'error, warning, or never'
+    default: 'error'
+  lang:
+    description: 'en or zh'
+    default: 'en'
+outputs:
+  errors:
+    description: 'Number of reported errors'
+  warnings:
+    description: 'Number of reported warnings'
+  existing:
+    description: 'Number of excluded baseline findings'
+  paths:
+    description: 'Number of paths in the inspected snapshot'
+runs:
+  using: node24
+  main: action.js
